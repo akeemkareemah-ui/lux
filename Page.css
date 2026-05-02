@@ -1,0 +1,199 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:black;
+color:white;
+overflow-x:hidden;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 80px;
+background:black;
+}
+
+.navbar a{
+color:#D4AF37;
+margin-left:20px;
+text-decoration:none;
+}
+
+.logo{
+font-family:'Playfair Display',serif;
+color:#D4AF37;
+}
+
+.hero{
+height:90vh;
+background:url(Images/Hero.png) center/cover no-repeat;
+display:flex;
+align-items:center;
+padding:20px;
+}
+
+.hero-text{
+max-width:500px;
+color:white;
+}
+
+.hero h1{
+font-size:40px;
+font-family:'Playfair Display',serif;
+color:#D4AF37;
+margin-bottom:20px;
+}
+
+.hero button{
+padding:10px 20px;
+background:#D4AF37;
+color:black;
+border:none;
+cursor:pointer;
+font-weight:bold;
+font-size:16px;
+}
+
+.products{
+padding:80px;
+text-align:center;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:#111;
+padding:20px;
+border:1px solid #D4AF37;
+}
+
+.card img{
+width:100%;
+display:block;
+}
+
+.about{
+padding:80px;
+}
+
+.about-container{
+display:flex;
+align-items:center;
+gap:40px;
+}
+
+.about img{
+width:50%;
+}
+
+.about button{
+margin-top:20px;
+background:#D4AF37;
+border:none;
+padding:10px 20px;
+color:black;
+cursor:pointer;
+}
+
+.features{
+display:flex;
+justify-content:space-around;
+padding:50px;
+background:#111;
+color:#D4AF37;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:black;
+color:#D4AF37;
+}
+
+@media (max-width:768px){
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+flex-direction:column;
+text-align:center;
+gap:10px;
+padding:20px;
+}
+
+
+.navbar nav{
+    display: flex;
+flex-direction:row;
+flex-wrap:wrap;
+justify-content:center;
+gap:35px;
+}
+
+.navbar a{
+margin:0;
+}
+
+.hero{
+height:70vh;
+background:url(Images/Hero.png) center/cover no-repeat;
+display:block;
+position:relative;
+padding:20px;
+}
+
+.hero-text{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%, -50%);
+text-align:center;
+width:90%;
+z-index:2;
+}
+
+.hero::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.4);
+z-index:1;
+}
+.hero h1{
+font-size:32px;
+}
+
+.product-grid{
+grid-template-columns:1fr;
+}
+
+.about-container{
+flex-direction:column;
+text-align:center;
+}
+
+.about img{
+width:100%;
+}
+
+.features{
+flex-direction:column;
+gap:20px;
+text-align:center;
+}
+
+}
